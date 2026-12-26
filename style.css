@@ -66,7 +66,7 @@ body.light-mode {
 /* ============================================
    ACCENT COLOURS — the brush button cycles these.
    Purple is the default above (with yellow pills);
-   other accents tint the pills to match.
+   each accent gets its opposite on the colour wheel for the pills.
    ============================================ */
 html[data-accent="red"] body {
   --bg-dark: #221716;
@@ -86,8 +86,8 @@ html[data-accent="red"] body {
   --accent-bottom: #dc3f44;
   --accent-glow: rgba(229, 72, 77, 0.25);
   --on-accent: #ffffff;
-  --yellow: #e5484d;
-  --yellow-text: #ffffff;
+  --yellow: #3ecf72;
+  --yellow-text: #06240f;
 }
 
 html[data-accent="red"] body.light-mode {
@@ -106,8 +106,8 @@ html[data-accent="red"] body.light-mode {
   --accent-top: #d13438;
   --accent-bottom: #d13438;
   --on-accent: #ffffff;
-  --yellow: #d13438;
-  --yellow-text: #ffffff;
+  --yellow: #3ecf72;
+  --yellow-text: #06240f;
 }
 
 html[data-accent="yellow"] body {
@@ -128,8 +128,8 @@ html[data-accent="yellow"] body {
   --accent-bottom: #fbb41f;
   --accent-glow: rgba(255, 189, 46, 0.25);
   --on-accent: #2a1d00;
-  --yellow: #ffbd2e;
-  --yellow-text: #2a1d00;
+  --yellow: #8a52d6;
+  --yellow-text: #ffffff;
 }
 
 html[data-accent="yellow"] body.light-mode {
@@ -148,8 +148,8 @@ html[data-accent="yellow"] body.light-mode {
   --accent-top: #ffc845;
   --accent-bottom: #fbb41f;
   --on-accent: #2a1d00;
-  --yellow: #f0ab14;
-  --yellow-text: #2a1d00;
+  --yellow: #8a52d6;
+  --yellow-text: #ffffff;
 }
 
 html[data-accent="green"] body {
@@ -170,8 +170,8 @@ html[data-accent="green"] body {
   --accent-bottom: #32c265;
   --accent-glow: rgba(62, 207, 114, 0.25);
   --on-accent: #06240f;
-  --yellow: #3ecf72;
-  --yellow-text: #06240f;
+  --yellow: #d13438;
+  --yellow-text: #ffffff;
 }
 
 html[data-accent="green"] body.light-mode {
@@ -190,8 +190,8 @@ html[data-accent="green"] body.light-mode {
   --accent-top: #4bd87f;
   --accent-bottom: #4bd87f;
   --on-accent: #06240f;
-  --yellow: #2bb862;
-  --yellow-text: #06240f;
+  --yellow: #d13438;
+  --yellow-text: #ffffff;
 }
 
 html[data-accent="blue"] body {
@@ -212,8 +212,8 @@ html[data-accent="blue"] body {
   --accent-bottom: #2f83e6;
   --accent-glow: rgba(59, 143, 240, 0.25);
   --on-accent: #ffffff;
-  --yellow: #3b8ff0;
-  --yellow-text: #ffffff;
+  --yellow: #ff9a2e;
+  --yellow-text: #2a1200;
 }
 
 html[data-accent="blue"] body.light-mode {
@@ -232,8 +232,8 @@ html[data-accent="blue"] body.light-mode {
   --accent-top: #1f74d6;
   --accent-bottom: #1f74d6;
   --on-accent: #ffffff;
-  --yellow: #1f74d6;
-  --yellow-text: #ffffff;
+  --yellow: #ff9a2e;
+  --yellow-text: #2a1200;
 }
 
 html[data-accent="pink"] body {
@@ -254,8 +254,8 @@ html[data-accent="pink"] body {
   --accent-bottom: #d9468f;
   --accent-glow: rgba(226, 85, 156, 0.25);
   --on-accent: #ffffff;
-  --yellow: #e2559c;
-  --yellow-text: #ffffff;
+  --yellow: #b5d935;
+  --yellow-text: #1d2600;
 }
 
 html[data-accent="pink"] body.light-mode {
@@ -274,8 +274,8 @@ html[data-accent="pink"] body.light-mode {
   --accent-top: #cc3d85;
   --accent-bottom: #cc3d85;
   --on-accent: #ffffff;
-  --yellow: #cc3d85;
-  --yellow-text: #ffffff;
+  --yellow: #b5d935;
+  --yellow-text: #1d2600;
 }
 
 body {
