@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarocchi — Retzonel</title>
+  <meta name="description" content="Tarocchi is an Android idle card game built around one satisfying swipe: stack cards, chain combos and keep earning even while you're away." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="_project_page.css">
+
+  <script src="../script.js"></script>
+</head>
+
+<body class="project-page">
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo" style="text-decoration:none;">Retzonel ⚡</a>
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
+
+    <div class="pp-header">
+      <p class="pp-eyebrow">GAME • 2026</p>
+      <h1 class="pp-title">Tarocchi</h1>
+      <p class="pp-tagline">An idle card game built around one satisfying swipe. Stack cards, chain combos, throw the stack, and keep earning even while you're away.</p>
+    </div>
+
+    <div class="pp-meta">
+      <div class="pp-meta-item">
+        <span class="pp-meta-label">Role</span>
+        <span class="pp-meta-value">Solo Developer</span>
+      </div>
+      <div class="pp-meta-item">
+        <span class="pp-meta-label">Timeframe</span>
+        <span class="pp-meta-value">December 2026</span>
+      </div>
+      <div class="pp-meta-item">
+        <span class="pp-meta-label">Platform</span>
+        <span class="pp-meta-value">Android</span>
+      </div>
+      <div class="pp-meta-item">
+        <span class="pp-meta-label">Status</span>
+        <span class="pp-meta-value">In Progress</span>
+      </div>
+    </div>
+
+    <div class="pp-hero-image">
+        <video src="../assets/images/project-cards/tarochi-gameplay.mp4" aria-label="Tarocchi gameplay" autoplay muted loop playsinline controls
+        onerror="this.parentElement.style.background='var(--bg-card)'"></video>
+    </div>
+
+    <div class="pp-links">
+      <a href="https://play.google.com/store/apps/details?id=com.rtzn_l.tarocchi" target="_blank" class="btn btn-primary">Play on Google Play</a>
+    </div>
+
+    <div class="pp-section">
+      <h2>Overview</h2>
+      <p>Tarocchi is a mobile idle game in the Cookie Clicker tradition, with a twist: instead of tapping, you flick cards onto a stack, and the payoff is the whole stack flying off the screen. Matching colours, suits and numbers in a row builds combos that multiply every payout, while upgrades, Jokers and an Auto Swiper turn it into a deep progression loop.</p>
+      <p>I designed, built and balanced the whole game as a solo developer in Unity.</p>
+    </div>
+
+    <div class="pp-section">
+      <h2>Highlights</h2>
+      <ul>
+        <li>A swipe-driven core loop: stacks are scored when thrown, with colour, suit and number combos, plus golden cards and wild "magic" cards</li>
+        <li>Five upgrade paths (Deck Height, Auto Swiper, Crystal Ball, Magic Wand, Talisman) with exponential cost curves, tuned with a custom balance simulator so the first Reshuffle lands around the two-hour mark</li>
+        <li>A prestige system ("Reshuffle") that trades progress for permanent Jokers and payout bonuses</li>
+        <li>Retention features: offline earnings, a 7-day daily reward streak, daily quests, achievements and a flying golden card event</li>
+        <li>Collectible deck skins applied at runtime through shared materials, so one card pool covers all 52 faces and every skin</li>
+        <li>Event-driven architecture: systems talk through a central event bus, with saving, settings, audio, haptics, opt-in rewarded ads and in-app purchases</li>
+        <li>Built for budget Android phones: pooled effects, a 60 FPS target and a low-graphics mode</li>
+      </ul>
+    </div>
+
+    <div class="pp-section">
+      <h2>Stack</h2>
+      <div class="pp-tags">
+        <span class="pp-tag">Unity 6</span>
+        <span class="pp-tag">C#</span>
+        <span class="pp-tag">URP</span>
+        <span class="pp-tag">DOTween</span>
+        <span class="pp-tag">TextMesh Pro</span>
+        <span class="pp-tag">Unity IAP</span>
+        <span class="pp-tag">Yodo1Mas</span>
+        <span class="pp-tag">Android</span>
+      </div>
+    </div>
+
+    <div class="pp-footer-nav">
+      <a href="../index.html#projects" class="back-link" style="margin-bottom:0;">&larr; Back to Projects</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Retzonel</p>
+  </footer>
+
+</body>
+
+</html>

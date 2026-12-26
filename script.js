@@ -135,3 +135,64 @@ function toggleTheme() {
 
     type();
   })();
+
+  // ============================================
+  // ACCENT COLOUR BRUSH
+  // Adds a brush button beside the theme toggle that
+  // cycles the accent colour and remembers the choice.
+  // Colours live in style.css under ACCENT COLOURS.
+  // ============================================
+  (function accentBrush() {
+    const ACCENTS = ['purple', 'red', 'yellow', 'green', 'blue', 'pink'];
+    let current = 'purple';
+    try {
+      const saved = localStorage.getItem('accent');
+      if (ACCENTS.includes(saved)) current = saved;
+    } catch (e) {}
+    // applied right away so the page doesn't flash purple first
+    document.documentElement.dataset.accent = current;
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const themeToggle = document.getElementById('themeToggle');
+      if (!themeToggle) return;
+
+      const brush = document.createElement('button');
+      brush.type = 'button';
+      brush.className = 'theme-toggle accent-toggle';
+      brush.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.7 3.3a2.4 2.4 0 0 0-3.4 0L9.6 11l3.4 3.4 7.7-7.7a2.4 2.4 0 0 0 0-3.4zM7.5 12.5c-2.2 0-3.8 1.7-3.8 3.9 0 1.5-.7 2.4-1.7 3 .9 1 2.4 1.6 4 1.6 3 0 5.3-2 5.3-4.8 0-2.1-1.6-3.7-3.8-3.7z"/></svg>';
+      const label = () => {
+        brush.title = 'Change accent colour (now ' + current + ')';
+        brush.setAttribute('aria-label', brush.title);
+      };
+      label();
+
+      brush.addEventListener('click', () => {
+        current = ACCENTS[(ACCENTS.indexOf(current) + 1) % ACCENTS.length];
+        document.documentElement.dataset.accent = current;
+        label();
+        try { localStorage.setItem('accent', current); } catch (e) {}
+      });
+
+      themeToggle.before(brush);
+    });
+  })();
+
+  // ============================================
+  // PROJECT MEDIA SIZING
+  // Matches the hero panel to the real width/height of
+  // its image or video.
+  // ============================================
+  window.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.pp-hero-image').forEach(panel => {
+      const media = panel.querySelector('img, video');
+      if (!media) return;
+
+      const fit = () => {
+        const w = media.videoWidth || media.naturalWidth;
+        const h = media.videoHeight || media.naturalHeight;
+        if (w && h) panel.style.setProperty('--media-ratio', w / h);
+      };
+      media.addEventListener(media.tagName === 'VIDEO' ? 'loadedmetadata' : 'load', fit);
+      fit();
+    });
+  });

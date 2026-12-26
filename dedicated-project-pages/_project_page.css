@@ -93,23 +93,29 @@
   font-weight: 600;
 }
 
-/* Hero image — big rounded panel */
+/* Hero media — the panel takes the shape of whatever is inside it
+   (image or video, landscape or portrait). script.js sets --media-ratio
+   once the file's real size is known. */
 .pp-hero-image {
   position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
+  width: min(100%, calc(80vh * var(--media-ratio, 1.7778)));
   overflow: hidden;
   border-radius: var(--radius);
   border: 2px solid var(--border);
   background: var(--bg-card);
-  margin-bottom: 2.5rem;
+  margin: 0 auto 2.5rem;
 }
 
-.pp-hero-image img {
+.pp-hero-image img,
+.pp-hero-image video {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
   display: block;
+}
+
+/* keeps the panel from collapsing if the file is missing or still loading */
+.pp-hero-image:not([style*="--media-ratio"]) {
+  aspect-ratio: 16 / 9;
 }
 
 /* Links row */

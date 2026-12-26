@@ -20,6 +20,10 @@
   --accent-dim: #7f5fc9;
   --accent-text: #c4a0f5;       /* lighter purple for text on dark */
   --accent-shadow: #5c3f9a;
+  --accent-top: #ad7aee;        /* primary button gradient */
+  --accent-bottom: #9b66de;
+  --accent-glow: rgba(162, 109, 229, 0.25);
+  --on-accent: #ffffff;         /* text sitting on the accent */
   --yellow: #ffbd2e;
   --yellow-text: #2a1d00;
   --border: #34344a;
@@ -59,6 +63,221 @@ body.light-mode {
   --btn2-text: #ffffff;
 }
 
+/* ============================================
+   ACCENT COLOURS — the brush button cycles these.
+   Purple is the default above (with yellow pills);
+   other accents tint the pills to match.
+   ============================================ */
+html[data-accent="red"] body {
+  --bg-dark: #221716;
+  --bg-card: #302120;
+  --bg-card-2: #3b2b2a;
+  --text-primary: #fff1f0;
+  --text-secondary: #b59997;
+  --border: #492f2d;
+  --border-strong: #5d403f;
+  --btn2-bg: #503b39;
+  --btn2-shadow: #372726;
+  --accent-green: #e5484d;
+  --accent-dim: #c23a3f;
+  --accent-text: #ff8a8e;
+  --accent-shadow: #96272b;
+  --accent-top: #ee5a5f;
+  --accent-bottom: #dc3f44;
+  --accent-glow: rgba(229, 72, 77, 0.25);
+  --on-accent: #ffffff;
+  --yellow: #e5484d;
+  --yellow-text: #ffffff;
+}
+
+html[data-accent="red"] body.light-mode {
+  --bg-dark: #fcf0ef;
+  --bg-card: #ffffff;
+  --bg-card-2: #f9e3e2;
+  --text-primary: #2a1716;
+  --text-secondary: #725250;
+  --border: #f0d2d0;
+  --border-strong: #e2b6b3;
+  --btn2-bg: #503b39;
+  --btn2-shadow: #2f2322;
+  --accent-green: #d13438;
+  --accent-text: #b4232a;
+  --accent-shadow: #8c2226;
+  --accent-top: #d13438;
+  --accent-bottom: #d13438;
+  --on-accent: #ffffff;
+  --yellow: #d13438;
+  --yellow-text: #ffffff;
+}
+
+html[data-accent="yellow"] body {
+  --bg-dark: #1e1911;
+  --bg-card: #2b2419;
+  --bg-card-2: #362e21;
+  --text-primary: #fbf4e9;
+  --text-secondary: #ac9f8a;
+  --border: #41351f;
+  --border-strong: #544730;
+  --btn2-bg: #49402f;
+  --btn2-shadow: #322a1d;
+  --accent-green: #ffbd2e;
+  --accent-dim: #e0a420;
+  --accent-text: #ffcb57;
+  --accent-shadow: #b98312;
+  --accent-top: #ffc845;
+  --accent-bottom: #fbb41f;
+  --accent-glow: rgba(255, 189, 46, 0.25);
+  --on-accent: #2a1d00;
+  --yellow: #ffbd2e;
+  --yellow-text: #2a1d00;
+}
+
+html[data-accent="yellow"] body.light-mode {
+  --bg-dark: #f8f2e9;
+  --bg-card: #ffffff;
+  --bg-card-2: #f1e8d8;
+  --text-primary: #251b0a;
+  --text-secondary: #685a40;
+  --border: #e6d9c2;
+  --border-strong: #d4c09e;
+  --btn2-bg: #49402f;
+  --btn2-shadow: #2b251c;
+  --accent-green: #f0ab14;
+  --accent-text: #855800;
+  --accent-shadow: #a87408;
+  --accent-top: #ffc845;
+  --accent-bottom: #fbb41f;
+  --on-accent: #2a1d00;
+  --yellow: #f0ab14;
+  --yellow-text: #2a1d00;
+}
+
+html[data-accent="green"] body {
+  --bg-dark: #141c16;
+  --bg-card: #1e2920;
+  --bg-card-2: #263329;
+  --text-primary: #eef8f0;
+  --text-secondary: #93a797;
+  --border: #283c2c;
+  --border-strong: #394f3e;
+  --btn2-bg: #354639;
+  --btn2-shadow: #222f25;
+  --accent-green: #3ecf72;
+  --accent-dim: #2fae5d;
+  --accent-text: #6ee39a;
+  --accent-shadow: #22874a;
+  --accent-top: #4bd87f;
+  --accent-bottom: #32c265;
+  --accent-glow: rgba(62, 207, 114, 0.25);
+  --on-accent: #06240f;
+  --yellow: #3ecf72;
+  --yellow-text: #06240f;
+}
+
+html[data-accent="green"] body.light-mode {
+  --bg-dark: #edf6ee;
+  --bg-card: #ffffff;
+  --bg-card-2: #dfeee1;
+  --text-primary: #112115;
+  --text-secondary: #4a634f;
+  --border: #cbe1cf;
+  --border-strong: #abccb2;
+  --btn2-bg: #354639;
+  --btn2-shadow: #202922;
+  --accent-green: #2bb862;
+  --accent-text: #14713a;
+  --accent-shadow: #1c7f43;
+  --accent-top: #4bd87f;
+  --accent-bottom: #4bd87f;
+  --on-accent: #06240f;
+  --yellow: #2bb862;
+  --yellow-text: #06240f;
+}
+
+html[data-accent="blue"] body {
+  --bg-dark: #151b22;
+  --bg-card: #1e2630;
+  --bg-card-2: #27303c;
+  --text-primary: #eef6ff;
+  --text-secondary: #93a3b6;
+  --border: #29384a;
+  --border-strong: #3a4a5e;
+  --btn2-bg: #364251;
+  --btn2-shadow: #232c38;
+  --accent-green: #3b8ff0;
+  --accent-dim: #2f76c9;
+  --accent-text: #80bbff;
+  --accent-shadow: #235a99;
+  --accent-top: #4c9cf5;
+  --accent-bottom: #2f83e6;
+  --accent-glow: rgba(59, 143, 240, 0.25);
+  --on-accent: #ffffff;
+  --yellow: #3b8ff0;
+  --yellow-text: #ffffff;
+}
+
+html[data-accent="blue"] body.light-mode {
+  --bg-dark: #edf4fc;
+  --bg-card: #ffffff;
+  --bg-card-2: #dfeaf9;
+  --text-primary: #121e2c;
+  --text-secondary: #4b5d74;
+  --border: #ccdcf1;
+  --border-strong: #acc5e4;
+  --btn2-bg: #364251;
+  --btn2-shadow: #20272f;
+  --accent-green: #1f74d6;
+  --accent-text: #1660b8;
+  --accent-shadow: #175391;
+  --accent-top: #1f74d6;
+  --accent-bottom: #1f74d6;
+  --on-accent: #ffffff;
+  --yellow: #1f74d6;
+  --yellow-text: #ffffff;
+}
+
+html[data-accent="pink"] body {
+  --bg-dark: #21171b;
+  --bg-card: #2e2126;
+  --bg-card-2: #3a2b31;
+  --text-primary: #fff1f6;
+  --text-secondary: #b399a3;
+  --border: #462e39;
+  --border-strong: #5a404b;
+  --btn2-bg: #4e3b43;
+  --btn2-shadow: #36262d;
+  --accent-green: #e2559c;
+  --accent-dim: #c04482;
+  --accent-text: #ff94c8;
+  --accent-shadow: #963263;
+  --accent-top: #ea66a9;
+  --accent-bottom: #d9468f;
+  --accent-glow: rgba(226, 85, 156, 0.25);
+  --on-accent: #ffffff;
+  --yellow: #e2559c;
+  --yellow-text: #ffffff;
+}
+
+html[data-accent="pink"] body.light-mode {
+  --bg-dark: #fbeff4;
+  --bg-card: #ffffff;
+  --bg-card-2: #f7e3eb;
+  --text-primary: #29161e;
+  --text-secondary: #70525e;
+  --border: #edd2dc;
+  --border-strong: #deb5c6;
+  --btn2-bg: #4e3b43;
+  --btn2-shadow: #2e2327;
+  --accent-green: #cc3d85;
+  --accent-text: #b02c70;
+  --accent-shadow: #8a2458;
+  --accent-top: #cc3d85;
+  --accent-bottom: #cc3d85;
+  --on-accent: #ffffff;
+  --yellow: #cc3d85;
+  --yellow-text: #ffffff;
+}
+
 body {
   font-family: var(--font-body);
   background: var(--bg-dark);
@@ -78,7 +297,7 @@ h1, h2, h3 {
 
 ::selection {
   background: var(--accent-green);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 /* ============================================
@@ -99,9 +318,9 @@ h1, h2, h3 {
 }
 
 .btn-primary {
-  background: linear-gradient(180deg, #ad7aee 0%, #9b66de 100%);
-  color: #fff;
-  box-shadow: 0 5px 0 var(--accent-shadow), 0 10px 18px rgba(162, 109, 229, 0.25);
+  background: linear-gradient(180deg, var(--accent-top) 0%, var(--accent-bottom) 100%);
+  color: var(--on-accent);
+  box-shadow: 0 5px 0 var(--accent-shadow), 0 10px 18px var(--accent-glow);
 }
 
 .btn-outline {
@@ -116,7 +335,7 @@ h1, h2, h3 {
 }
 
 .btn-primary:hover {
-  box-shadow: 0 7px 0 var(--accent-shadow), 0 14px 22px rgba(162, 109, 229, 0.3);
+  box-shadow: 0 7px 0 var(--accent-shadow), 0 14px 22px var(--accent-glow);
 }
 
 .btn-outline:hover {
@@ -223,6 +442,11 @@ nav {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.accent-toggle {
+  color: var(--accent-green);
+  margin-right: 0;
 }
 
 .theme-toggle:hover {
@@ -347,6 +571,7 @@ nav {
 }
 
 .social-links a:hover {
+  color: var(--on-accent);
   background: var(--accent-green);
   box-shadow: 0 6px 0 var(--accent-shadow);
   transform: translateY(-2px);
@@ -446,7 +671,7 @@ section {
 
 .skill-card i p {
   background: var(--accent-green);
-  color: #fff;
+  color: var(--on-accent);
   font-style: normal;
   font-weight: 700;
   font-size: 0.88rem;
@@ -529,7 +754,7 @@ section {
 .timeline-entry .date {
   display: inline-block;
   background: var(--accent-green);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 0.85rem;
   font-weight: 800;
   padding: 0.15rem 0.85rem;
@@ -666,6 +891,7 @@ section {
 }
 
 .project-links a:hover {
+  color: var(--on-accent);
   background: var(--accent-green);
   box-shadow: 0 5px 0 var(--accent-shadow);
   transform: translateY(-2px);
@@ -684,6 +910,7 @@ section {
 
 /* first link in the row ("Details") is the purple primary one */
 .project-links a.live-link:first-child {
+  color: var(--on-accent);
   background: var(--accent-green);
   box-shadow: 0 3px 0 var(--accent-shadow);
 }
@@ -722,6 +949,7 @@ section {
 }
 
 .contact-info a:hover {
+  color: var(--on-accent);
   background: var(--accent-green);
   box-shadow: 0 6px 0 var(--accent-shadow);
   transform: translateY(-2px);
